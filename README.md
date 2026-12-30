@@ -32,16 +32,28 @@ Speak or type, get a translation, and hear it read aloud. Supports 12 languages,
 - API keys stay on the server, and voice recordings are never stored
 - Automated tests for the backend and the frontend
 - *Status: feature-complete and tested against mock services. Live provider keys and the Docker run are still to come.*
+- ## 🎥 Project Demonstrations
 
-**Built with:** Java 21 · Spring Boot · MySQL · Flyway · JavaScript · Web Audio API · JUnit 5 · Mockito
+Watch my applications in action. These short demonstrations showcase their functionality, user interfaces and the technologies I used to build them.
 
-### [Space Blasters](https://github.com/Mdunusana/my_FINALGAME)
+### 1. Retail Inventory & Stock Management System
 
-A browser space shooter with enemies, a boss fight and sound, drawn with WebGL shaders.
+A full-stack inventory application built with Java, Spring Boot, MySQL and React.
 
-**Built with:** JavaScript · WebGL · gl-matrix
+- Product and inventory management
+- Sales processing and automatic stock updates
+- Role-based authentication
+- Dashboard, reports and audit logging
 
----
+**▶ [Watch the application demonstration]()**
+
+**Source code:** [GitHub Repository](https://github.com/Mdunusana/inventory-system)
+
+
+
+
+
+
 
 ## Working on now
 
